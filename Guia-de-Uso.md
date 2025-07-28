@@ -1,8 +1,8 @@
 Bem-vindo(a) ao template LaTeX do PPG-DTECS. Este ficheiro é um guia de consulta rápida para o ajudar a começar. A filosofia deste modelo é simples: configure uma vez, use em todo o lado.
 
-
-1. Estrutura de Ficheiros Essencial
 ***********************************
+**1. Estrutura de Ficheiros Essencial**
+
 Para começar, você só precisa de se preocupar com os seguintes ficheiros e pastas:
 
 - configuracoes.tex: É aqui que todas as informações principais do seu trabalho são definidas. Comece por este ficheiro.
@@ -17,8 +17,9 @@ Para começar, você só precisa de se preocupar com os seguintes ficheiros e pa
 
 **Atenção**: NÃO EDITE o ficheiro comandos.cls. Ele é o motor que faz toda a formatação funcionar automaticamente.
 
-2. Configuração Inicial (Apenas uma vez)
 ****************************************
+**2. Configuração Inicial (Apenas uma vez)**
+
 Abra o ficheiro configuracoes.tex e preencha as seguintes informações nos campos apropriados:
 
 Autor e Orientador:
@@ -43,8 +44,11 @@ Informações do Trabalho:
 
 Escolha \mestrado ou \doutorado (descomente a linha correta e comente a outra).
 
-3. Escrita e Estrutura do Texto
-*******************************
+
+***
+
+**3. Escrita e Estrutura do Texto**
+
 Nos ficheiros dentro da pasta Capitulos/, utilize os comandos padrão do LaTeX para estruturar o seu texto. A numeração e a inclusão no Sumário são automáticas.
 
 \chapter{Nome do Capítulo}
@@ -53,8 +57,11 @@ Nos ficheiros dentro da pasta Capitulos/, utilize os comandos padrão do LaTeX p
 
 \subsection{Nome da Subsecção}
 
-4. Citações e Referências (ABNT)
-********************************
+
+***
+
+**4. Citações e Referências (ABNT)**
+
 O template formata as citações no texto e a lista de referências final de forma automática, seguindo as normas da ABNT.
 
 Para uma citação entre parênteses (Autor, ANO), use:
@@ -65,8 +72,11 @@ Para uma citação integrada ao texto, como "Segundo Autor (ANO)...", use:
 
 Segundo \textcite{chave_zotero}...
 
-5. Figuras e Tabelas
-********************
+
+***
+
+**5. Figuras e Tabelas**
+
 As listas de figuras e tabelas são geradas automaticamente a partir das legendas.
 
 Para inserir uma Figura:
@@ -113,8 +123,11 @@ Use apenas linhas horizontais essenciais:
 
 Use tabularx para texto longo: Como já documentado, para tabelas com texto que precisa de quebrar em várias linhas, use sempre o ambiente tabularx.
 
-6. Listas Automáticas
-*********************
+
+***
+
+**6. Listas Automáticas**
+
 Lista de Siglas: Na primeira vez que usar uma sigla, utilize o comando \Sigla.
 
 Exemplo: ... a Associação Brasileira de Normas Técnicas (\Sigla{Associação Brasileira de Normas Técnicas}{ABNT}) ...
@@ -127,8 +140,11 @@ Defina os seus termos no ficheiro Elementos/glossario.tex.
 
 No texto, chame o termo usando \gls{rotulo_do_termo}.
 
-7. Outras Ferramentas
-*********************
+
+***
+
+**7. Outras Ferramentas**
+
 No seu texto, em vez de escrever os valores diretamente, use o comando \SI{<número>}{<unidade>}.
 
 Exemplos:
@@ -143,5 +159,7 @@ Para "3 cm x 4 cm", escreva: \SI{3x4}{\centi\meter}
 
 O resultado é uma formatação tipograficamente perfeita e consistente em todo o documento.
 
+
+***
 
 Este template foi desenhado para cuidar de toda a complexidade da formatação, permitindo que você se concentre no mais importante: a sua pesquisa.

@@ -6,9 +6,6 @@ Alguns links importantes:
 
 > O template editável no Overleaf: https://www.overleaf.com/read/fppqkzzkpsrv#eb220c
 
-> O nosso guia de uso: https://github.com/d2024100533/Template-para-Dissertacoes-e-Teses-do-PPG-DTECS-UNIFEI/wiki/Guia-de-Uso
-
-
 ***********************************
 **1. Estrutura de Ficheiros Essencial**
 
